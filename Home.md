@@ -1,3 +1,3 @@
 Welcome to the JohnChanML.github.io wiki!
 
-Testing
+Machine Learning - how to teach machine to read tables?
